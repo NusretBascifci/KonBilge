@@ -2,7 +2,7 @@ KonBilge
 
 konbilge.deb kurulum dosyasının md5sum=79e31d17418fe41b7c9d241dd3f99148
 
-Türkçe'den Braille (Kabartma) Çeviri Programı.
+Türkçe den Braille (Kabartma) Çeviri Programı.
 
 Programın exe uzantılı kurulum dosyası, açıklaması,videosu
 
@@ -23,5 +23,3 @@ Bütün pardus sürümleri için çalışabilmesi için Oracle OpenJDK 17.0.2+8 
 Kendi Kabartma.ttf fontu font klasöründedir.
 
 Harici kullanılan kütüphaneler dist-lib klasöründedir.
-
-Convert Turkish to Braille
